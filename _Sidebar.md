@@ -18,3 +18,34 @@ O*NET v28.2 scales preserved
 job_match_score™ (0-100 proprietary)
 scraping_relevance flags
 Moodle-ready structure
+
+
+---
+
+## 🎯 *Primary Use Cases*
+
+👨‍💻 Technical content teams (1M+ developers)
+
+🤖 AI/LLM training (occupational taxonomies)
+
+🎓 Moodle courseware (batch question banks)
+
+💼 HR tech (skills-gap analysis)
+
+
+---
+
+## 🚀 *Get Started*
+
+```bash
+pip install pandas
+df = pd.read_csv('onet_labor_skills_computational_linguistics.csv').iloc[5:]
+df.nlargest(10, 'job_match_score')
+
+[📥 Download CSV](https://www.perplexity.ai/search/onet_labor_skills_computational_linguistics.csv)
+
+Computational Economics + DigCompEdu + Computational Linguistics
+
+
+
+
